@@ -17,9 +17,10 @@
 
 ### /static/scripts/rbs/
 - rbs-booking.js - Booking page js
-- rbs-calendars.js - Resource information for FullCalendar Scheduler. ResourceID must match the corresponding CALDAV client calendarName.
+- rbs-resources.js - Resource information for FullCalendar Scheduler. ResourceID must match the corresponding CALDAV client calendarName.
+- rbs-calendars.js - General fullCalendar code such as resizing.
 - rbs-data.js - Data analysis js
 - rbs-info.js - Room information page js
-- rbs-main.js - FullCalendar page js
+- rbs-viewer.js - FullCalendar page js
 - rbs-resizing.js - Resizing js
 - rbs.js - Global app variables. Debug toggle is in this file.
